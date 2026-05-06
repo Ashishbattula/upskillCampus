@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #eef4ff;
+    color: #222;
+}
+
+.hero {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    padding: 25px 8%;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 35px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #62d2ff;
+}
+
+.nav-btn {
+    background: #62d2ff;
+    color: #0f2027;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 55px 10px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    opacity: 0.95;
+}
+
+.stats {
+    width: 86%;
+    margin: -35px auto 35px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.stat-card h2 {
+    color: #203a43;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: #555;
+}
+
+.container {
+    width: 86%;
+    margin: auto;
+}
+
+.upload-section,
+.search-section,
+.files-section {
+    background: white;
+    padding: 28px;
+    margin-bottom: 28px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #203a43;
+    margin-bottom: 20px;
+}
+
+.form-grid,
+.search-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #333;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #c9d7e8;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    border-color: #2c5364;
+}
+
+small {
+    margin-top: 6px;
+    color: #666;
+}
+
+.submit-btn,
+.search-btn {
+    border: none;
+    background: #203a43;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.submit-btn:hover,
+.search-btn:hover {
+    background: #2c5364;
+}
+
+.message {
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.success {
+    background: #e5f8ec;
+    color: #187a3b;
+    border: 1px solid #8fd6a5;
+}
+
+.error {
+    background: #ffecec;
+    color: #b00020;
+    border: 1px solid #f0a2a2;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 950px;
+}
+
+th {
+    background: #203a43;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #e3eaf3;
+    vertical-align: middle;
+}
+
+tr:hover {
+    background: #f6fbff;
+}
+
+.category-badge {
+    background: #e3f5ff;
+    color: #203a43;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.download-btn,
+.delete-btn {
+    text-decoration: none;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.download-btn {
+    background: #2a9d8f;
+    color: white;
+}
+
+.delete-btn {
+    background: #e63946;
+    color: white;
+}
+
+.no-data {
+    text-align: center;
+    color: #666;
+    padding: 25px;
+}
+
+footer {
+    background: #203a43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+@media (max-width: 900px) {
+    .stats,
+    .form-grid,
+    .search-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container,
+    .stats {
+        width: 92%;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
